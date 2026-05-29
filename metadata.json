@@ -1,0 +1,6 @@
+{
+  "name": "Electricity Grid Explorer",
+  "description": "An interactive power grid simulation and visualization displaying energy flow, generation sources, real-time stability metrics, and hazard controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
